@@ -3,6 +3,10 @@
 A Manifest V3 extension that replaces YouTube's live chat with Twitch chat. 
 Works on Firefox but **untested** with Chromium based browsers.
 
+# Screenshots
+
+![Preview](./screenshots/preview.png)
+
 ## Install locally
 
 ### Chromium Based Browsers
