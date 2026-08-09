@@ -36,6 +36,7 @@ Your saved channel overrides should work normally.
 
 > [!NOTE]
 > Important limitation :
+>
 > A temporary extension is removed whenever Firefox restarts. To install it permanently in regular Firefox, it must be packaged and signed through **Mozilla Add-ons**. Firefox Developer Edition and Nightly also provide development options for testing unsigned extensions.
 > 
 > If it doesn’t activate, open `about:addons`, select the extension, and ensure it has permission to access `youtube.com`.
