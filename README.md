@@ -34,7 +34,8 @@ After updating an already loaded copy, click the extension's **Reload** button o
 
 Your saved channel overrides should work normally.
 
-> [!NOTE] Important limitation
+> [!NOTE]
+> Important limitation !
 > A temporary extension is removed whenever Firefox restarts. To install it permanently in regular Firefox, it must be packaged and signed through **Mozilla Add-ons**. Firefox Developer Edition and Nightly also provide development options for testing unsigned extensions.
 > 
 > If it doesn’t activate, open `about:addons`, select the extension, and ensure it has permission to access `youtube.com`.
@@ -61,7 +62,8 @@ The mapping is stored locally for that specific YouTube channel and reused on fu
 
 ##### WHY TWITCH EMOTES & LOGIN DOESN'T WORK ?
 
-> [!IMPORTANT] Fix Twitch Emotes & Login Issue for Firefox :
+> [!IMPORTANT]
+> Fix Twitch Emotes & Login Issue for Firefox :
 > 1. Open the Twitch channel directly and confirm you’re logged in.
 > 2. Return to the YouTube stream.
 > 3. Click Firefox’s **shield icon** beside the address bar.
@@ -69,5 +71,6 @@ The mapping is stored locally for that specific YouTube channel and reused on fu
 > 5. Reload the page and reopen the embedded chat.
 >
 
-> [!CAUTION] For Chromium ? Untested
+> [!CAUTION]
+> For Chromium ? Untested
 
