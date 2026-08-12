@@ -7,6 +7,9 @@ Works on Firefox but **untested** with Chromium based browsers.
 
 ![Preview](./screenshots/preview.png)
 
+## [Download This Extension!!](https://addons.mozilla.org/addon/youtube-chat-to-twitch-chat/)
+
+
 ## Install locally
 
 ### Chromium Based Browsers
