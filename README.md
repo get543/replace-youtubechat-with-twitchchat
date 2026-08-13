@@ -78,3 +78,6 @@ The mapping is stored locally for that specific YouTube channel and reused on fu
 > [!CAUTION]
 > For Chromium ? Untested
 
+## Credit
+
+<a href="https://www.flaticon.com/free-icons/communication" title="communication icons">Communication icons created by Vectors Market - Flaticon</a>
