@@ -3,12 +3,12 @@
 A Manifest V3 extension that replaces YouTube's live chat with Twitch chat. 
 Works on Firefox but **untested** with Chromium based browsers.
 
+## [⬇️ Click Here to Download ⬇️](https://addons.mozilla.org/addon/youtube-chat-to-twitch-chat/)
+
+
 # Screenshots
 
 ![Preview](./screenshots/preview.png)
-
-## [Download This Extension!!](https://addons.mozilla.org/addon/youtube-chat-to-twitch-chat/)
-
 
 ## Install locally
 
