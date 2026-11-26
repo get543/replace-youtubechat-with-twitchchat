@@ -1,10 +1,31 @@
 # YouTube to Twitch Chat
 
-A Manifest V3 extension that replaces YouTube's live chat with Twitch chat. 
-Works on Firefox but **untested** with Chromium based browsers.
+Replaces YouTube's live chat with the matching Twitch chat. Install the standalone
+userscript with Tampermonkey (or a compatible userscript manager) and manage its
+settings directly on YouTube.
 
 ## [⬇️ Click Here to Download ⬇️](https://addons.mozilla.org/addon/youtube-chat-to-twitch-chat/)
 
+## Install as a userscript
+
+1. Install Tampermonkey in your browser.
+2. Open [`youtube-twitch-chat.user.js`](./youtube-twitch-chat.user.js) from this repository.
+3. Click **Raw**, then confirm the installation in Tampermonkey.
+4. Open or reload a YouTube livestream with live chat.
+5. Use the always-visible chat switch button near the top-right of the page.
+
+If you already installed an earlier version, update it in Tampermonkey's
+Dashboard and then reload YouTube.
+
+On livestreams, move the cursor to reveal the chat controls near the top-right.
+They fade away after the cursor is idle. Use the switch button to change chats;
+**Chat settings** opens the channel options and changes to a close button in
+the same place. Settings are saved in YouTube's local storage on this browser.
+
+## Install the browser extension
+
+The original browser-extension build is still available below for users who
+prefer a toolbar popup.
 
 # Screenshots
 
